@@ -16,8 +16,11 @@ import OrderSuccessButton from "./_components/OrderSuccessButton";
 import { Suspense } from "react";
 import Loader from "@/components/Loader";
 
+export const dynamic = "force-dynamic";
+
 const Success = async ({
   searchParams: { session_id, productId, buyNowTypeSingle },
+  
 }) => {
   if (!session_id) {
     throw new Error("Session Id is not there.");

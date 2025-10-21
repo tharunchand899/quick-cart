@@ -273,14 +273,7 @@ const AddtoCartCard = ({ userCartItems }) => {
       ))}
 
 
-      <div className="container mx-auto py-10">
-         <Calendar
-    mode="single"
-    selected={date}
-    onSelect={setDate}
-    className="rounded-lg border"
-  />
-      </div>
+     
     </>
   );
 };
